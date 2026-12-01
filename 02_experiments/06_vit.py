@@ -18,13 +18,11 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
 from tensorflow.keras.callbacks import EarlyStopping
 
-# Caminho para o arquivo HDF5 o Google Drive
-from google.colab import drive
-drive.mount('/content/drive', force_remount=True)
-file_path = '/content/drive/MyDrive/Colab Notebooks/tz_soja.hdf5'
+# Carregar o dataset HDF5
+dataset_path = 'tz_soja.hdf5'
 
 # Carregando o dataset
-with h5py.File(file_path, "r") as hdf5_file:
+with h5py.File(dataset_path, "r") as hdf5_file:
     images = np.array(hdf5_file["images"])
     class_names = np.array(hdf5_file["class_names"])
 

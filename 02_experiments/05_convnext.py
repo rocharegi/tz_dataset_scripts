@@ -17,10 +17,8 @@ from tensorflow import keras
 from tensorflow.keras import layers
 from tensorflow.keras.callbacks import EarlyStopping
 
-# Caminho para o arquivo HDF5 o Google Drive
-from google.colab import drive
-drive.mount('/content/drive', force_remount=True)
-dataset_path = '/content/drive/MyDrive/Colab Notebooks/tz_soja_224.hdf5'
+# Carregar o dataset HDF5
+dataset_path = 'tz_soja_224.hdf5'
 
 with h5py.File(dataset_path, "r") as f:
     images = np.array(f["images"])

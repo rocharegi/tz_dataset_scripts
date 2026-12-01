@@ -8,7 +8,6 @@ from tensorflow.keras.utils import to_categorical
 from tensorflow.keras.callbacks import EarlyStopping
 from tensorflow.keras.applications import EfficientNetB0
 from tensorflow.keras import layers, Model, Input
-from google.colab import drive
 
 # Carregar o dataset HDF5
 dataset_path = 'tz_soja.hdf5'

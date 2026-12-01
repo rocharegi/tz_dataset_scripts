@@ -103,10 +103,9 @@ python 01_preprocessing/01_cut_images.py ./dados/imagens_originais ./dados/semen
 
 Os scripts em `02_experiments/` foram originalmente desenvolvidos para execução no **Google Colab** com Google Drive montado. Antes de executá-los localmente:
 
-1. **Dataset HDF5**: Certifique-se de que o arquivo `tz_soja.hdf5` (ou `tz_soja_224.hdf5` no caso de `05_convnext.py`) esteja no caminho definido na variável `dataset_path` / `file_path` do script.
+1. **Dataset HDF5**: Certifique-se de que o arquivo `tz_soja.hdf5` (ou `tz_soja_224.hdf5` no caso de `05_convnext.py`) esteja no diretório de execução ou ajuste a variável `dataset_path` / `file_path` no script.
 2. **Diretório de saída**: Ajuste a variável `output_dir` (ou `exp_title` em `05_convnext.py`) para uma pasta local existente (por padrão, aponta para `/content/drive/MyDrive/Colab Notebooks/results/` ou `.../resultados/`).
-3. **Importação do Google Colab**: Nos scripts `04_efficientnet_B0-B7.py`, `05_convnext.py` e `06_vit.py`, remova ou comente as linhas com `from google.colab import drive` e `drive.mount(...)` se estiver rodando fora do Colab.
-4. **Seleção de descritores (opcional)**: Nos scripts `07_decision_tree.py`, `08_svm.py` e `09_mlp.py`, você pode descomentar/comentar as entradas do dicionário `experiments` para escolher quais descritores (`Cor`, `GLCM`, `LBP`, `HOG` ou `Combinação de Todas`) deseja executar.
+3. **Seleção de descritores (opcional)**: Nos scripts `07_decision_tree.py`, `08_svm.py` e `09_mlp.py`, você pode descomentar/comentar as entradas do dicionário `experiments` para escolher quais descritores (`Cor`, `GLCM`, `LBP`, `HOG` ou `Combinação de Todas`) deseja executar.
 
 #### Exemplos de execução
 
